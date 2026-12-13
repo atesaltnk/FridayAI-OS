@@ -1,4 +1,4 @@
-![Friday AI OS — PYTHON   /   VOICE + TEXT — b69aff](.github/readme-cover.svg)
+![Friday AI OS — PYTHON   /   VOICE + TEXT — b69aff](.github/readme-cover.png)
 
 # 💡 Friday AI OS ![visitors](https://visitor-badge.laobi.icu/badge?page_id=fridayaios)
 
